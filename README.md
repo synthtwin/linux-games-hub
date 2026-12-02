@@ -45,11 +45,11 @@ O projeto foi desenvolvido utilizando **Vibe Coding**, com auxílio da IA **Clau
 
 # 📸 Interface
 
-> *(Adicione aqui algumas capturas de tela do programa.)*
+## 📸 Screenshots
 
-```
-screenshot.png
-```
+<p align="center">
+  <img src="screenshot1.png" width="800">
+</p>
 
 ---
 
