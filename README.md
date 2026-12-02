@@ -45,8 +45,6 @@ O projeto foi desenvolvido utilizando **Vibe Coding**, com auxílio da IA **Clau
 
 # 📸 Interface
 
-## 📸 Screenshots
-
 <p align="center">
   <img src="screenshot1.png" width="800">
 </p>
