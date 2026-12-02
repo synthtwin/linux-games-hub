@@ -21,7 +21,7 @@ O **Jogos Hub** é um launcher leve para Linux que organiza todos os seus jogos 
 
 Ele detecta automaticamente executáveis, **AppImages** e arquivos **.desktop**, exibindo seus ícones de forma organizada para que você possa iniciar seus jogos com apenas um clique.
 
-O projeto foi desenvolvido utilizando **Vibe Coding**, com auxílio da IA **Claude** durante o processo de desenvolvimento, implementação de funcionalidades e refinamento da interface. fileciteturn0file0L2-L18
+O projeto foi desenvolvido utilizando **Vibe Coding**, com auxílio da IA **Claude** durante o processo de desenvolvimento, implementação de funcionalidades e refinamento da interface.
 
 ---
 
