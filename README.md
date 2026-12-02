@@ -39,8 +39,7 @@ O projeto foi desenvolvido utilizando **Vibe Coding**, com auxílio da IA **Clau
 - ✨ Diversos efeitos de partículas
 - 🔄 Atualização automática quando novos jogos são adicionados
 - 📁 Escolha da pasta onde ficam os jogos
-- 🖥️ Interface em tela cheia (F11 alterna entre janela e fullscreen) fileciteturn0file0L57-L76 fileciteturn0file0L541-L891
-
+- 🖥️ Interface em tela cheia (F11 alterna entre janela e fullscreen)
 ---
 
 # 📸 Interface
@@ -101,7 +100,7 @@ Tudo pode ser alterado diretamente pela interface.
 
 Sempre que um jogo for adicionado ou removido da pasta selecionada, o launcher atualizará automaticamente a lista.
 
-Não é necessário reiniciar o programa. fileciteturn0file0L805-L891
+Não é necessário reiniciar o programa.
 
 ---
 
